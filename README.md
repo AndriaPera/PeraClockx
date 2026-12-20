@@ -1,30 +1,28 @@
-PeraClock
-
 PeraClock is a customizable iOS school timetable and countdown app built with SwiftUI.
 
-It helps students organize their school day, follow their timetable, and keep track of the time remaining until the next lesson or break.
+It helps students organize their school day, manage their lessons, and keep track of the time remaining until the next lesson or break.
 
 MAIN SCREEN
 
-The main screen displays the current time, date, and countdown information to help you keep track of your school day.
+The main screen displays the current time and countdown information, helping you keep track of your school day.
 
-![Main Screen](screenshots/page%20(1).jpeg)
+![Main Screen](screenshots/page%20(3).jpeg)
 
-TIMETABLE
+EDIT TIMETABLE
 
-View your lessons and their start and end times. The current lesson is highlighted so you can quickly see where you are in your schedule.
+Add and customize your lessons by setting their names, start times, and end times.
 
-![Timetable](screenshots/page%20(2).jpeg)
+![Edit Timetable](screenshots/page%20(1).jpeg)
 
-CUSTOMIZATION
+LESSONS
 
-Choose a theme and personalize the app's appearance to suit your preferences.
+View your lessons in the calendar and keep track of your school schedule.
 
-![Themes](screenshots/page%20(3).jpeg)
+![Lessons](screenshots/page%20(2).jpeg)
 
-SETTINGS
+SETTINGS AND THEMES
 
-Configure the app and customize your school timetable.
+Customize the app's appearance by choosing different themes in the settings.
 
 ![Settings](screenshots/page%20(4).jpeg)
 
@@ -32,8 +30,8 @@ FEATURES
 
 - Live clock and date
 - Lesson and break countdowns
-- Customizable lesson times
-- Current lesson highlighting
+- Customizable lesson names and times
+- Calendar with lessons
 - Multiple themes
 - Georgian, English, and German languages
 - Offline support
@@ -55,19 +53,6 @@ git clone https://github.com/AndriaPera/PeraClockx.git
 1. Open SchoolClock.xcodeproj in Xcode.
 2. Select an iOS simulator or connect your iPhone.
 3. Build and run the project.
-
-PROJECT STRUCTURE
-
-PeraClockx/
-├── .github/
-│   └── workflows/
-├── SchoolClock.xcodeproj/
-├── SchoolClock/
-├── screenshots/
-├── LICENSE
-└── README.md
-
-DEVELOPMENT
 
 PeraClock is an independent open-source project currently under development.
 
